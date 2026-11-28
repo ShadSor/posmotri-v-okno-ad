@@ -9,6 +9,9 @@ html {
 }
 
 .page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   inline-size: 1200px;
   block-size: 100%;
   margin: auto;
@@ -68,9 +71,8 @@ ol {
 .content {
   display: flex;
   justify-content: center;
-  align-items: center;
-  gap: 30px;
-  block-size: 100%;
+  align-items: flex-end;
+  gap: 33px;
   padding: 30px;
 }
 
@@ -96,15 +98,14 @@ ol {
 .content__details {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 31px;
   inline-size: 396px;
-  block-size: 100%;
 }
 
 .title {
   font-family: Oswald, sans-serif;
-  font-size: 70px;
-  line-height: 0.58;
+  font-size: 75px;
+  line-height: 0.95;
   text-transform: uppercase;
 }
 
@@ -114,14 +115,14 @@ ol {
 
 .content__list-container {
   position: relative;
-  block-size: 480px;
+  block-size: 294px;
   overflow-y: auto;
 }
 
 .content__list {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 26px;
 }
 
 .content__list-item {
@@ -161,14 +162,18 @@ ol {
 }
 
 .content__video-card-description-container {
+  display: flex;
+  flex-direction: column;
   flex-grow: 1;
+  gap: 5px;
   min-inline-size: 0;
 }
 
 .content__video-card-title {
   overflow: hidden;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 28px;
+  line-height: 1.1;
   text-transform: uppercase;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -177,16 +182,16 @@ ol {
 .content__video-card-description {
   display: -webkit-box;
   overflow: hidden;
-  font-size: 14px;
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 1.1;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
 }
 
 .content__video-card-thumbnail {
   flex-shrink: 0;
-  inline-size: 131px;
-  block-size: 86px;
+  inline-size: 196px;
+  block-size: 105px;
   object-fit: cover;
   object-position: center;
 }
@@ -310,4 +315,9 @@ ol {
 .more-button {
   inline-size: 100%;
 }
+
+
+
+
+
 
